@@ -98,11 +98,30 @@ flowchart TD
 
 ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
-*Las obligaciones que aplican a tu proyecto, **con su norma** y sus condiciones.*
+| Obligación | Por qué le toca al proyecto | Norma oficial | Estado |
+|---|---|---|---|
+| IVA | La tienda venderá cartas, sobres y productos físicos a cambio de dinero, por lo que deberá aplicar y declarar el IVA correspondiente a sus operaciones. | [Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido, art. 4](https://www.boe.es/eli/es/l/1992/12/28/37/con). Consultado el 03-12-2026. | leído |
+| IRPF | Al tratarse de un negocio gestionado por un autónomo, los beneficios obtenidos por la actividad económica deberán declararse en el IRPF. | [Ley 35/2006, de 28 de noviembre, del IRPF, art. 27](https://www.boe.es/eli/es/l/2006/11/28/35/con). Consultado el 03-12-2026. | leído |
+| Facturación | La tienda deberá emitir y conservar las facturas o justificantes correspondientes a sus ventas y conservar las facturas de sus proveedores. | [Real Decreto 1619/2012, de 30 de noviembre, arts. 1 y 2](https://www.boe.es/eli/es/rd/2012/11/30/1619/con). Consultado el 03-12-2026. | leído |
+| Alta del trabajador en la Seguridad Social | Al contratar a una persona para gestionar pedidos y atender a los clientes, el titular deberá solicitar su afiliación y alta en la Seguridad Social antes de que comience a trabajar. | [Real Decreto Legislativo 8/2015, de 30 de octubre, Ley General de la Seguridad Social, art. 139](https://www.boe.es/eli/es/rdlg/2015/10/30/8/con). Consultado el 03-12-2026. | leído |
+| Contrato y registro de jornada | La persona contratada deberá disponer de un contrato laboral y la empresa deberá registrar diariamente su jornada de trabajo. | [Real Decreto Legislativo 2/2015, de 23 de octubre, Estatuto de los Trabajadores, arts. 8 y 34.9](https://www.boe.es/eli/es/rdlg/2015/10/23/2/con). Consultado el 03-12-2026. | sin leer: pendiente de comprobar los artículos |
+| Prevención de riesgos laborales | El trabajador realizará tareas administrativas y de gestión utilizando ordenadores y pantallas. La empresa deberá evaluar los riesgos y garantizar unas condiciones de trabajo seguras. | [Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, arts. 14 y 16](https://www.boe.es/eli/es/l/1995/11/08/31/con) y [Real Decreto 488/1997, de 14 de abril, sobre pantallas de visualización](https://www.boe.es/eli/es/rd/1997/04/14/488). Consultados el 03-12-2026. | leído |
+| Protección de datos (obligación adicional) | La web almacenará datos de clientes, como nombres, direcciones de envío, correos electrónicos y datos relacionados con sus cuentas y pedidos. | [Reglamento (UE) 2016/679 (RGPD)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) y [Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales](https://www.boe.es/eli/es/lo/2018/12/05/3/con). Consultados el 03-12-2026. | sin leer: pendiente de revisar |
 
 ## 6. Ayudas y subvenciones (CE 1h)
 
-*Al menos **una** ayuda real: fuente, requisitos y plazo.*
+| Campo | Contenido |
+|---|---|
+| Convocatoria y código BDNS | Resolución de 1 de julio de 2026, de la Consejería de Ciencia, Industria y Empleo. Código BDNS: 916969. |
+| Fuente y fecha de acceso | [Base de Datos Nacional de Subvenciones (BDNS)](https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/916969) y [BOPA, 13 de julio de 2026](https://miprincipado.asturias.es/ast/bopa/disposiciones?_pa_sede_bopa_web_portlet_SedeBopaDispositionWeb_mvcRenderCommandName=%2Fdisposition%2Fdetail&p_p_id=pa_sede_bopa_web_portlet_SedeBopaDispositionWeb&p_p_lifecycle=0&p_r_p_dispositionDate=13%2F07%2F2026&p_r_p_dispositionReference=2026-05798&p_r_p_dispositionText=2026-05798). Consultados el 03-12-2026. |
+| Quién puede pedirla | Personas físicas o jurídicas, agrupaciones, comunidades de bienes y otras entidades que tengan la consideración de PYME comercial y desarrollen su actividad en establecimientos comerciales situados en Asturias, con domicilio social y fiscal en el Principado. |
+| Qué cubre | Entre otras actuaciones, la implantación del comercio electrónico, los sistemas integrados de gestión de la empresa y la mejora de la imagen digital. |
+| Qué excluye | No se consideran subvencionables automáticamente todos los gastos tecnológicos. Deben ajustarse a las actuaciones y condiciones establecidas en las bases reguladoras y en la convocatoria. |
+| Cuánto | Hasta el 50 % de la inversión subvencionable. El importe concreto depende de los gastos admitidos y de las condiciones de la convocatoria. |
+| Plazo | Del 14 de julio de 2026 al 14 de agosto de 2026. |
+| Cómo se pide | Mediante tramitación electrónica en la sede del Principado de Asturias, buscando el procedimiento AYUD0351T01. |
+| Bases reguladoras | [Resolución de 26 de mayo de 2025, publicada en el BOPA de 10 de junio de 2025](https://sede.asturias.es/bopa/2025/06/10/2025-04492.pdf). |
+| Estado | Cerrada. El plazo de solicitud terminó el 14 de agosto de 2026. |
 
 ## 7. Guion de trabajo (CE 1i)
 
