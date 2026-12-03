@@ -75,11 +75,13 @@ flowchart TD
 
 > **Guía.** Numera los requisitos **funcionales** como **RF-01, RF-02…** (qué hace el sistema) y los **no funcionales** como **RNF-01…** (cómo lo hace: rendimiento, seguridad, usabilidad, disponibilidad, accesibilidad). Las **restricciones** (plazo, presupuesto, tecnología obligatoria, normativa) como **REST-01…**. Cada requisito debe tener **una medida o una prueba**. Si aún no sabes cómo lo probarás, escribe «pendiente» y complétalo antes de H3.
 
-| ID | Requisito | Tipo (funcional / no funcional / restricción) | Cómo se verifica |
-|---|---|---|---|
-| RF-01 | [RELLENAR] | funcional | |
-| RNF-01 | [RELLENAR] | no funcional | |
-| REST-01 | [RELLENAR] | restricción | |
+| ID | Objetivo | Cómo se mide |
+|---|---|---|
+| OBJ-01 | Permitir a los usuarios crear y gestionar mazos de Magic: The Gathering seleccionando las cartas que poseen y las que necesitan comprar. | El usuario puede crear un mazo, añadir y eliminar cartas y diferenciar entre cartas disponibles y pendientes de compra. |
+| OBJ-02 | Recomendar cartas adecuadas para completar los espacios vacíos de un mazo según las cartas seleccionadas y el arquetipo elegido. | Al dejar espacios vacíos, el sistema muestra recomendaciones relacionadas con el contenido del mazo y permite seleccionar cartas para completarlo. |
+| OBJ-03 | Facilitar la compra de cartas mostrando los sobres en los que aparecen y sus precios. | El usuario puede consultar los sobres disponibles para conseguir una carta y visualizar sus precios. |
+| OBJ-04 | Proporcionar una calculadora que estime la media de sobres necesarios para conseguir una carta según su rareza y el tipo de sobre. | La calculadora muestra una estimación numérica de sobres necesarios para cada rareza y tipo de sobre seleccionado. |
+
 
 ### Matriz de trazabilidad
 
@@ -87,9 +89,12 @@ flowchart TD
 
 > **Guía.** Ejemplo ficticio: *OBJ-01 Gestionar citas → RF-02 Crear una cita → CU-03 → `POST /citas` → prueba P-07.* Cada RF y cada RNF de la tabla anterior debe aparecer aquí.
 
-| Objetivo | Requisito | Caso de uso | Pantalla o endpoint | Prueba o indicador |
-|---|---|---|---|---|
-| OBJ-01 [RELLENAR] | RF-01 | | | pendiente |
+| Objetivo | Requisito |
+|---|---|
+| OBJ-01 Crear y gestionar mazos seleccionando cartas propias y cartas por comprar. | RF-01 Crear y gestionar mazos. RF-02 Seleccionar cartas propias y pendientes de compra. |
+| OBJ-02 Recomendar cartas según el contenido del mazo, los espacios vacíos y el arquetipo. | RF-03 Recomendar cartas para completar mazos. RF-04 Seleccionar el arquetipo del mazo. |
+| OBJ-03 Mostrar los sobres que contienen las cartas y sus precios. | RF-05 Consultar sobres disponibles y precios de las cartas. |
+| OBJ-04 Calcular la media de sobres necesarios para conseguir una carta según su rareza. | RF-06 Calcular la probabilidad y la media estimada de sobres necesarios. |
 
 ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
@@ -102,6 +107,16 @@ flowchart TD
 ## 7. Guion de trabajo (CE 1i)
 
 *Fases, hitos y responsables del proyecto. Puede enlazar al tablero de GitHub Projects.*
+
+| Fase | Fechas | Tareas principales | Responsable | Hito |
+|---|---|---|---|---|
+| 1. Análisis | 6-nov a 26-nov | Estudio de tiendas de Magic: The Gathering; identificación de requisitos y funcionalidades. | Yo; el tutor revisa | H1 - 26-nov |
+| 2. Diseño | 26-nov a 10-dic | Diseño de interfaces; diseño de la base de datos y estructura de la aplicación. | Yo | — |
+| 3. Planificación | 10-dic a 21-ene | Planificación del desarrollo; organización de tareas y análisis de riesgos. | Yo | H2 - 21-ene |
+| 4. Implementación | 21-ene a 31-mar | Desarrollo del constructor de mazos; sistema de recomendaciones y catálogo de cartas. | Yo | — |
+| 5. Pruebas | 1-abr a 23-abr | Pruebas de funcionalidades; detección y corrección de errores. | Yo | — |
+| 6. Despliegue | 26-abr a 7-may | Publicación de la aplicación; configuración del entorno y documentación de uso. | Yo | H3 - 7-may |
+| 7. Seguimiento y cierre | 11-feb a 18-jun | Seguimiento del proyecto; elaboración de la memoria y preparación de la defensa. | Yo; el tutor evalúa | — |
 
 ## 8. Glosario
 
