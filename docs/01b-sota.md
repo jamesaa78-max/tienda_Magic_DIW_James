@@ -62,8 +62,7 @@
 
 ## 5. Hueco y diferenciación (CE 1e)
 
-*Qué **no cubren** las soluciones del apartado 2 y qué aporta tu proyecto. Es tu **propuesta de valor**, en 3-5 líneas, sin exagerar: si hay soluciones mejores que la tuya para algunos usuarios, dilo.*
-
+Las soluciones actuales cubren **piezas sueltas**: Moxfield y Archidekt son excelentes para construir y llevar la colección, pero no venden ni recomiendan según los espacios vacíos; EDHREC sugiere cartas, pero fuera del contexto de “lo que ya tengo” y sin enlace a compra; las tiendas online permiten comprar, pero no ayudan a decidir **qué** comprar; las calculadoras de sobres son externas y no están conectadas al mazo.
 ## 6. Decisiones derivadas (CE 1e, 1f, 2b)
 
 *Qué consecuencias tiene este estudio en tu proyecto.*
