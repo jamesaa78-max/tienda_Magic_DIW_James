@@ -11,3 +11,5 @@
 - [Documento de inicio](docs/00-documentoInicio.md)
 - [Análisis](docs/01-analisis.md)
 - [Estado del arte](docs/01b-sota.md)
+
+Simulacro de entrega de hito realizado correctamente.
